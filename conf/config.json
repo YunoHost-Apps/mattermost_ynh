@@ -359,7 +359,8 @@
     "DiscoveryEndpoint": "",
     "ButtonText": "",
     "ButtonColor": "",
-    "UsePreferredUsername": false
+    "UsePreferredUsername": false,
+    "AdditionalScopes": ""
   },
   "GoogleSettings": {
     "Enable": false,
@@ -372,7 +373,8 @@
     "DiscoveryEndpoint": "",
     "ButtonText": "",
     "ButtonColor": "",
-    "UsePreferredUsername": false
+    "UsePreferredUsername": false,
+    "AdditionalScopes": ""
   },
   "Office365Settings": {
     "Enable": false,
@@ -573,7 +575,8 @@
     "ClientKey": "",
     "Trace": "",
     "IgnoredPurgeIndexes": "",
-    "EnableSearchPublicChannelsWithoutMembership": true
+    "EnableSearchPublicChannelsWithoutMembership": true,
+    "EnableFileIndexing": true
   },
   "DataRetentionSettings": {
     "EnableMessageDeletion": false,
@@ -715,7 +718,9 @@
     "EnableMFIPluginSignaturePublicKey": true,
     "RecurringScheduledPosts": false,
     "PostDeliveryTracking": false,
-    "EnforceLogPathRoot": false
+    "EnforceLogPathRoot": false,
+    "HealthDashboard": false,
+    "OpenIdAttributeSync": true
   },
   "ImportSettings": {
     "Directory": "./import",
