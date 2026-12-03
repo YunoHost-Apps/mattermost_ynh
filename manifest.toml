@@ -5,7 +5,7 @@ name = "Mattermost"
 description.en = "Collaboration platform built for developers"
 description.fr = "Plateforme de collaboration conçue pour les développeurs"
 
-version = "12.0.1~ynh1"
+version = "12.1.1~ynh1"
 
 maintainers = ["pmorinerie"]
 
@@ -76,27 +76,27 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.team]
-        amd64.url = "https://releases.mattermost.com/12.0.1/mattermost-team-12.0.1-linux-amd64.tar.gz"
-        amd64.sha256 = "1e7512f4782d4df552543f60ca17cc572a9ddc8faaebc3942dcc40b4f6a979d9"
-        arm64.url = "https://releases.mattermost.com/12.0.1/mattermost-team-12.0.1-linux-arm64.tar.gz"
-        arm64.sha256 = "6246ebcba8418606ac98e1e9ee5b0cd732e75190bb0c67c4d66a5503007aecf8"
+        amd64.url = "https://releases.mattermost.com/12.1.1/mattermost-team-12.1.1-linux-amd64.tar.gz"
+        amd64.sha256 = "6034d2d0e9c81bdcf8126f34a14fdf845a88b6f8a459c9e78550d3ce15bd46cb"
+        arm64.url = "https://releases.mattermost.com/12.1.1/mattermost-team-12.1.1-linux-arm64.tar.gz"
+        arm64.sha256 = "fe244c4826ad8bef7c6fabc68593cd40898f6c11757497417bf01a0cea71a364"
         armhf.url = "https://github.com/remiheens/mattermost-docker-arm/releases/download/v12.0.0/mattermost-v12.0.0-linux-arm.tar.gz"
         armhf.sha256 = "5ea25a25ecc5f1f8682a848d1d5e5b13be3de8c3b7dfe3598104a805ba8162f1"
 
         [resources.sources.enterprise]
-        amd64.url = "https://releases.mattermost.com/12.0.1/mattermost-enterprise-12.0.1-linux-amd64.tar.gz"
-        amd64.sha256 = "f74b26f3a245b336b5dc7978a71ac7cd17ba22601de2c68b223dd0114cb2676c"
-        arm64.url = "https://releases.mattermost.com/12.0.1/mattermost-enterprise-12.0.1-linux-arm64.tar.gz"
-        arm64.sha256 = "ba24c46927e67fb789d712be95c76045c9a8e0a3dfde472306b902b12f3efce7"
+        amd64.url = "https://releases.mattermost.com/12.1.1/mattermost-enterprise-12.1.1-linux-amd64.tar.gz"
+        amd64.sha256 = "02eb409a54d675fe70227e08c8d7de86206776ccc155bcedb2b474235920e22f"
+        arm64.url = "https://releases.mattermost.com/12.1.1/mattermost-enterprise-12.1.1-linux-arm64.tar.gz"
+        arm64.sha256 = "ab275d917b7037bb1a3438ffb5d282c41eb9fa4e68cb4f53af4ea11ad28b0d73"
 
         [resources.sources.mostlymatter]
         in_subdir = false
         extract = false
         rename = "mostlymatter"
-        amd64.url = "https://packages.framasoft.org/projects/mostlymatter/mostlymatter-amd64-v12.0.1"
-        amd64.sha256 = "6f332edcd1904aebf1119b8b1de0d3ef37fedaf331dbb9a1e0e64879d64655b3"
-        arm64.url = "https://packages.framasoft.org/projects/mostlymatter/mostlymatter-arm64-v12.0.1"
-        arm64.sha256 = "fcfd9724f677e92296ab1331f8511e12d916c4f4662a173673b9d35371ae7070"
+        amd64.url = "https://packages.framasoft.org/projects/mostlymatter/mostlymatter-amd64-v12.1.1"
+        amd64.sha256 = "7aefe3e9ad0efa246b94f95b5ca99790112d4e5473e4d802136a591c1966fad9"
+        arm64.url = "https://packages.framasoft.org/projects/mostlymatter/mostlymatter-arm64-v12.1.1"
+        arm64.sha256 = "8679757389eb3772d5943a494976222099a2810243f63fcb3f77b2afd3cd4394"
 
     [resources.system_user]
     allow_email = true
