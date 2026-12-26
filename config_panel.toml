@@ -1,0 +1,11 @@
+version = "1.0"
+[main]
+
+    [main.main]
+        [main.main.enable_plugin_upload]
+        ask.en = "Allow manual plugin uploads"
+        ask.fr = "Autoriser le téléversement manuel de plugins"
+        type = "boolean"
+        bind = "PluginSettings>EnableUploads:__INSTALL_DIR__/config/config.json"
+        help.en = "Allow uploading plugin bundles (.tar.gz) directly from Mattermost's System Console (Plugins section, 'Upload Plugin' button) instead of copying them manually on the server. Only enable this if you trust your admins: an uploaded plugin executes arbitrary code on the server. Uploading also requires 'Require plugin signature' (PluginSettings.RequirePluginSignature) to be disabled, which is the default in this package. Restart the service for the change to take effect: yunohost service restart mattermost"
+        help.fr = "Autorise l'envoi de plugins (archives .tar.gz) directement depuis la console système de Mattermost (section Plugins, bouton 'Upload Plugin') au lieu de les copier manuellement sur le serveur. À n'activer que si vous faites confiance aux administrateurs : un plugin téléversé exécute du code arbitraire sur le serveur. L'envoi nécessite aussi que « Require plugin signature » (PluginSettings.RequirePluginSignature) soit désactivé, ce qui est le cas par défaut dans ce paquet. Redémarrez le service pour que le changement prenne effet : yunohost service restart mattermost"
