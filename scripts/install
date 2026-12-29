@@ -34,6 +34,7 @@ fi
 #=================================================
 ynh_script_progression "Updating configuration..."
 
+enable_plugin_upload=false
 ynh_config_add --template="config.json" --destination="$install_dir/config/config.json"
 
 #=================================================

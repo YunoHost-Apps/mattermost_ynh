@@ -627,8 +627,7 @@
   },
   "PluginSettings": {
     "Enable": true,
-    "EnableUploads": false,
-    "AllowInsecureDownloadURL": false,
+    "EnableUploads": __ENABLE_PLUGIN_UPLOAD__,
     "EnableHealthCheck": true,
     "Directory": "./plugins",
     "ClientDirectory": "./client/plugins",
