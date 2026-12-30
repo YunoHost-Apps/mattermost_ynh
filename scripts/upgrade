@@ -11,6 +11,11 @@ ynh_app_setting_set_default --key=version --value="Team"
 
 main_domain=$(cat /etc/yunohost/current_host)
 
+if [ -z "${enable_plugin_upload:-}" ]; then
+  enable_plugin_upload=false
+  ynh_app_setting_set_default --key=enable_plugin_upload --value=false
+fi
+
 #=================================================
 # STOP SYSTEMD SERVICE
 #=================================================
