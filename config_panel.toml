@@ -1,0 +1,11 @@
+version = "1.0"
+[main]
+
+    [main.main]
+        [main.main.enable_plugin_upload]
+        ask.en = "Allow manual plugin uploads"
+        ask.fr = "Autoriser le téléversement manuel de plugins"
+        type = "boolean"
+        bind = "PluginSettings>EnableUploads:__INSTALL_DIR__/config/config.json"
+        help.en = "Allow administrators to upload plugin bundles (.tar.gz) directly from Mattermost's System Console. Only enable this if you trust your admins: an uploaded plugin executes arbitrary code on the server. When disabled, plugins can only be installed by copying them manually on the server’s file system."
+        help.fr = "Autorise les administrateurs à téléverser des bundles de plugins (.tar.gz) directement depuis la console système de Mattermost. À n'activer que si vous faites confiance à vos administrateurs : un plugin téléversé exécute du code arbitraire sur le serveur. Lorsque cette option est désactivée, les plugins ne peuvent être installés qu'en les copiant manuellement sur le système de fichiers du serveur."

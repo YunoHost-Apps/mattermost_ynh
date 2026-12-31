@@ -11,6 +11,16 @@ ynh_app_setting_set_default --key=version --value="Team"
 
 main_domain=$(cat /etc/yunohost/current_host)
 
+# Normalize boolean: YunoHost stores booleans as 0/1, but config.json needs true/false
+if [ -z "${enable_plugin_upload:-}" ]; then
+  enable_plugin_upload=false
+  ynh_app_setting_set_default --key=enable_plugin_upload --value=0
+elif [ "$enable_plugin_upload" = "0" ]; then
+  enable_plugin_upload=false
+elif [ "$enable_plugin_upload" = "1" ]; then
+  enable_plugin_upload=true
+fi
+
 #=================================================
 # STOP SYSTEMD SERVICE
 #=================================================

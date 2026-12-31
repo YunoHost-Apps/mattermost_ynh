@@ -6,7 +6,7 @@ source /usr/share/yunohost/helpers
 # INITIALIZE AND STORE SETTINGS
 #=================================================
 
-email=$(ynh_user_get_info --username=$admin --key=mail)
+email=$(ynh_user_get_info --username="$admin" --key=mail)
 main_domain=$(cat /etc/yunohost/current_host)
 
 #=================================================
@@ -34,6 +34,7 @@ fi
 #=================================================
 ynh_script_progression "Updating configuration..."
 
+enable_plugin_upload=false
 ynh_config_add --template="config.json" --destination="$install_dir/config/config.json"
 
 #=================================================
