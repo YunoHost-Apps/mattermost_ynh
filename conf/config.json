@@ -219,7 +219,6 @@
     "EnablePublicLink": false,
     "ExtractContent": true,
     "ExtractContentTimeout": 10,
-    "ArchiveRecursion": false,
     "PublicLinkSalt": "",
     "InitialFont": "nunito-bold.ttf",
     "AmazonS3AccessKeyId": "",
@@ -399,7 +398,8 @@
     "DiscoveryEndpoint": "",
     "ButtonText": "",
     "ButtonColor": "#145DBF",
-    "UsePreferredUsername": false
+    "UsePreferredUsername": false,
+    "AdditionalScopes": ""
   },
   "LdapSettings": {
     "Enable": false,
@@ -453,6 +453,7 @@
     "EnableSyncWithLdapIncludeAuth": false,
     "IgnoreGuestsLdapSync": false,
     "Verify": true,
+    "VerifyAudience": true,
     "Encrypt": true,
     "SignRequest": false,
     "IdpURL": "",
@@ -507,6 +508,11 @@
     "RedisPassword": "",
     "RedisDB": -1,
     "RedisCachePrefix": "",
+    "RedisEnableTLS": false,
+    "RedisTLSSkipVerify": false,
+    "RedisTLSCA": "",
+    "RedisTLSClientCert": "",
+    "RedisTLSClientKey": "",
     "DisableClientCache": false
   },
   "ClusterSettings": {
@@ -652,7 +658,8 @@
     "AutomaticPrepackagedPlugins": true,
     "RequirePluginSignature": false,
     "MarketplaceURL": "https://api.integrations.mattermost.com",
-    "SignaturePublicKeyFiles": []
+    "SignaturePublicKeyFiles": [],
+    "RestrictUnauthenticatedWebappPlugins": true
   },
   "DisplaySettings": {
     "CustomURLSchemes": [],
@@ -673,7 +680,8 @@
     "CWSURL": "https://portal.test.cloud.mattermost.com",
     "CWSAPIURL": "https://api.internal.test.cloud.mattermost.com",
     "Disable": false,
-    "PreviewModalBucketURL": ""
+    "PreviewModalBucketURL": "",
+    "PreviewLandingPath": ""
   },
   "FeatureFlags": {
     "TestFeature": "off",
@@ -689,6 +697,7 @@
     "PermissionPolicies": true,
     "ChannelPermissionPolicies": true,
     "PolicySimulation": true,
+    "ChannelPermissionActions": false,
     "ContentFlagging": true,
     "EnableMattermostEntry": true,
     "MobileSSOCodeExchange": false,
@@ -700,6 +709,7 @@
     "EnableAIRecaps": false,
     "IntegratedBoards": false,
     "EnableDocs": false,
+    "ProductRail": false,
     "CJKSearch": true,
     "AggregatePluginMetrics": false,
     "ManagedChannelCategories": false,
@@ -709,6 +719,7 @@
     "MobileEphemeralMode": false,
     "PropertyFieldRank": true,
     "PropertyFieldGraph": true,
+    "PropertyFieldPermissionsV3": true,
     "TeamMembershipAccessControl": true,
     "ChannelAttributes": true,
     "ChannelAttributesRequired": false,
@@ -720,7 +731,11 @@
     "PostDeliveryTracking": false,
     "EnforceLogPathRoot": false,
     "HealthDashboard": false,
-    "OpenIdAttributeSync": true
+    "EnableBrotliCompression": false,
+    "OpenIdAttributeSync": true,
+    "SamlResponseXMLLimits": true,
+    "WebSocketFrameLimits": true,
+    "ContentTypeHeaderLimit": true
   },
   "ImportSettings": {
     "Directory": "./import",
